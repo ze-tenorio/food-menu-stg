@@ -9,6 +9,8 @@ import CpfEntryScreen from "./components/CpfEntryScreen";
 import { generateMenu, MenuPlan } from "./services/menuApi";
 import { getMenuHistory, getMenuDetail, MenuSummary } from "./services/menuHistoryApi";
 
+// Iniciando dev
+
 const App = () => {
   // Carregar CPF salvo do sessionStorage ao iniciar
   const getSavedCpf = () => {
